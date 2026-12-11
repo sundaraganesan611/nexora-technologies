@@ -762,6 +762,96 @@ button, input, textarea, select {
     background: linear-gradient(135deg, #201e18, #131313);
 }
 
+/* EMBER & OAK RESTAURANT PROJECT */
+
+.project-four {
+    background:
+        radial-gradient(circle at 75% 75%, rgba(169, 105, 52, 0.25), transparent 45%),
+        linear-gradient(135deg, #302016, #100d0b);
+}
+
+.restaurant-preview {
+    position: absolute;
+    bottom: 15px;
+    left: 22px;
+    right: 22px;
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.restaurant-plate {
+    width: 100px;
+    height: 100px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    border: 5px solid rgba(220, 180, 120, 0.6);
+    background: radial-gradient(circle, #8d5933 0%, #422a1c 65%, #17100c 70%);
+    box-shadow: 0 0 25px rgba(214, 179, 106, 0.15);
+}
+
+.restaurant-plate span {
+    color: #f0cf85;
+    font-family: Georgia, serif;
+    font-size: 42px;
+    font-weight: bold;
+}
+
+.restaurant-preview-lines {
+    flex: 1;
+    display: grid;
+    gap: 10px;
+}
+
+.restaurant-preview-lines span {
+    height: 7px;
+    border-radius: 10px;
+    background: rgba(214, 179, 106, 0.5);
+}
+
+.restaurant-preview-lines span:nth-child(2) {
+    width: 75%;
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.restaurant-preview-lines span:nth-child(3) {
+    width: 55%;
+    background: rgba(255, 255, 255, 0.12);
+}
+
+/* SINGLE PROJECT PORTFOLIO LAYOUT */
+
+.portfolio-grid {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 520px;
+    margin: 0 auto;
+}
+
+/* LIVE DEMO LINK */
+
+.project-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    white-space: nowrap;
+    padding: 9px 13px;
+    border: 1px solid var(--gold-border);
+    border-radius: 999px;
+    color: var(--gold);
+    font-size: 11px;
+    font-weight: 700;
+    transition: all 0.3s ease;
+}
+
+.project-link:hover {
+    background: var(--gold);
+    color: #080808;
+    transform: translateY(-2px);
+}
+
+
 .preview-window {
     position: absolute;
     width: 76%;
