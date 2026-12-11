@@ -770,6 +770,66 @@ button, input, textarea, select {
         linear-gradient(135deg, #302016, #100d0b);
 }
 
+/* SALON, GYM & RETAIL DEMO PREVIEWS */
+
+.project-salon {
+    background: linear-gradient(125deg, #f1ded6, #a86f70);
+}
+.project-salon > span,
+.project-salon > h3 {
+    color: #402d2a;
+}
+.project-gym {
+    background: radial-gradient(circle at 75% 65%, #58683b, #111712 70%);
+}
+.project-retail {
+    background: linear-gradient(135deg, #d8d8c9, #899481);
+}
+.project-retail > span,
+.project-retail > h3 {
+    color: #202820;
+}
+.sample-art {
+    position: absolute;
+    right: 28px;
+    bottom: 16px;
+    width: 150px;
+    height: 115px;
+    display: grid;
+    place-items: center;
+    border: 1px solid rgba(255,255,255,.35);
+    box-shadow: 0 14px 30px rgba(0,0,0,.18);
+}
+.sample-art span {
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+.salon-art {
+    border-radius: 48% 48% 8px 8px;
+    background: linear-gradient(145deg, #e9c9bd, #b77d79);
+}
+.salon-art span {
+    color: #fff4ec;
+    font: 600 54px Georgia, serif;
+}
+.gym-art {
+    background: linear-gradient(145deg, #b5d66b, #34432c);
+    transform: skewY(-5deg);
+}
+.gym-art span {
+    color: #11170e;
+    font-size: 24px;
+    font-style: italic;
+}
+.retail-art {
+    background: linear-gradient(145deg, #ece9dd, #aeb5a4);
+}
+.retail-art span {
+    color: #4e604d;
+    font: 800 36px Georgia, serif;
+}
+
+
 .restaurant-preview {
     position: absolute;
     bottom: 15px;
@@ -824,8 +884,8 @@ button, input, textarea, select {
 /* SINGLE PROJECT PORTFOLIO LAYOUT */
 
 .portfolio-grid {
-    grid-template-columns: minmax(0, 1fr);
-    max-width: 520px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 1000px;
     margin: 0 auto;
 }
 
