@@ -1464,3 +1464,78 @@ button, input, textarea, select {
         animation: none !important;
     }
 }
+
+
+/* ========================================================
+   NEXORA PORTFOLIO CARDS — BLACK & GOLD THEME
+   Portfolio-only styling; other sections remain unchanged.
+   ======================================================== */
+
+.portfolio-card {
+    background: linear-gradient(155deg, #171717 0%, #0b0b0b 100%);
+    border: 1px solid rgba(214, 179, 106, 0.18);
+    border-radius: 20px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.28);
+}
+
+.portfolio-card:hover {
+    border-color: rgba(214, 179, 106, 0.55);
+    box-shadow: 0 22px 48px rgba(0, 0, 0, 0.65), 0 0 28px rgba(214, 179, 106, 0.09);
+}
+
+.portfolio-card .project-preview {
+    background:
+        radial-gradient(circle at 78% 78%, rgba(214, 179, 106, 0.15), transparent 42%),
+        linear-gradient(135deg, #242018 0%, #111111 68%, #0b0b0b 100%);
+    border-bottom: 1px solid rgba(214, 179, 106, 0.12);
+}
+
+.portfolio-card .project-preview > span {
+    color: #D6B36A;
+}
+
+.portfolio-card .project-preview > h3 {
+    color: #F5F1E8;
+}
+
+.portfolio-card .sample-art {
+    background: linear-gradient(145deg, rgba(214, 179, 106, 0.22), rgba(20, 20, 20, 0.96));
+    border: 1px solid rgba(214, 179, 106, 0.38);
+    box-shadow: 0 14px 35px rgba(0, 0, 0, 0.42), inset 0 0 24px rgba(214, 179, 106, 0.06);
+}
+
+.portfolio-card .sample-art span {
+    color: #E4C783;
+}
+
+.portfolio-card .salon-art {
+    border-radius: 48% 48% 8px 8px;
+}
+
+.portfolio-card .gym-art {
+    transform: skewY(-5deg);
+}
+
+.portfolio-card .project-info {
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.015), transparent);
+}
+
+.portfolio-card .project-info h3 {
+    color: #F5F1E8;
+}
+
+.portfolio-card .project-info p {
+    color: #A7A29A;
+}
+
+.portfolio-card .project-link {
+    border-color: rgba(214, 179, 106, 0.42);
+    color: #D6B36A;
+    background: rgba(214, 179, 106, 0.045);
+}
+
+.portfolio-card .project-link:hover {
+    background: #D6B36A;
+    border-color: #D6B36A;
+    color: #080808;
+}
